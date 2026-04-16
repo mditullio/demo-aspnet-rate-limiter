@@ -1,2 +1,6 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="DemoAspNetRateLimiter/DemoAspNetRateLimiter.csproj" Id="8adefe35-4f0d-47e3-877b-afbd5ec606fd" />
 </Solution>
