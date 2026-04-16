@@ -133,3 +133,9 @@ You can repeat the same exercise as before but without authentication to see how
 ---
 
 This repository is intentionally small so the rate limiting setup is easy to inspect and adapt.
+
+You can find the full documentation for ASP.NET Core Rate Limiting in the official Microsoft docs:
+
+- [Rate limiting middleware in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/performance/rate-limit?view=aspnetcore-8.0)
+
+- [Rate limiter samples](https://learn.microsoft.com/en-us/aspnet/core/performance/rate-limit-samples?view=aspnetcore-8.0])
